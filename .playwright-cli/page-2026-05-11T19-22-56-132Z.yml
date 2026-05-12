@@ -1,0 +1,85 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - img "IFAD banner" [ref=e5]
+    - generic [ref=e7]:
+      - paragraph [ref=e8]: Opinion Mining From Local News PDFs
+      - heading "IFAD Opinion Network" [level=1] [ref=e9]
+      - paragraph [ref=e10]: A curated stance map of how IFAD is described across project news, climate-risk coverage, institutional diplomacy, and fertilizer-shock reporting.
+      - generic [ref=e11]:
+        - button "Center On IFAD" [ref=e12] [cursor=pointer]
+        - button "Reset View" [ref=e13] [cursor=pointer]
+  - main [ref=e14]:
+    - generic [ref=e15]:
+      - article [ref=e16]:
+        - paragraph [ref=e17]: Articles
+        - paragraph [ref=e18]: "13"
+        - paragraph [ref=e19]: PDF news sources mentioning IFAD or FIDA.
+      - article [ref=e20]:
+        - paragraph [ref=e21]: Entities
+        - paragraph [ref=e22]: "43"
+        - paragraph [ref=e23]: People, programs, governments, companies, and communities.
+      - article [ref=e24]:
+        - paragraph [ref=e25]: Country Contexts
+        - paragraph [ref=e26]: "12"
+        - paragraph [ref=e27]: Distinct country or regional contexts represented in the corpus.
+      - article [ref=e28]:
+        - paragraph [ref=e29]: Risk Links
+        - paragraph [ref=e30]: "5"
+        - paragraph [ref=e31]: 41 additional links are framed as project, policy, or partnership progress.
+    - generic [ref=e32]:
+      - generic [ref=e33]:
+        - generic [ref=e34]:
+          - generic [ref=e35]:
+            - paragraph [ref=e36]: Interactive Graph
+            - heading "Entity Network" [level=2] [ref=e37]
+          - generic [ref=e38]:
+            - generic [ref=e39]: Find entity
+            - searchbox "Find entity" [ref=e40]
+        - generic [ref=e41]:
+          - generic [ref=e42]: Supportive
+          - generic [ref=e44]: Constructive
+          - generic [ref=e46]: Warning
+          - generic [ref=e48]: Critical
+          - generic [ref=e50]: Adjacent
+        - paragraph [ref=e64]:
+          - text: Click any node to highlight the shortest path back to
+          - strong [ref=e65]: IFAD
+          - text: and inspect the linked evidence.
+      - complementary [ref=e66]:
+        - generic [ref=e68]:
+          - paragraph [ref=e69]: Selection
+          - heading "IFAD → Anupa Rimal Lamichhane" [level=2] [ref=e70]
+        - generic [ref=e71]:
+          - generic [ref=e72]:
+            - generic [ref=e73]:
+              - generic [ref=e74]: multilateral
+              - generic [ref=e75]: person
+              - generic [ref=e76]: Constructive
+            - paragraph [ref=e77]:
+              - strong [ref=e78]: represented by regional climate lead
+            - paragraph [ref=e79]: Lamichhane is the IFAD speaker giving the Pakistan climate-risk warnings.
+          - generic [ref=e80]:
+            - heading "Evidence Trail" [level=3] [ref=e81]
+            - article [ref=e82]:
+              - generic [ref=e83]:
+                - generic [ref=e84]: Constructive
+                - generic [ref=e85]: direct
+              - heading "Breathe Pakistan International Climate Change Conference concludes with calls for climate resilience, coordinated action" [level=4] [ref=e86]
+              - generic [ref=e87]: Dawn · 2026-05-07 · Pakistan
+              - paragraph [ref=e88]: Places IFAD in a climate-policy and agriculture-risk conversation rather than a bilateral project story.
+              - link "Open article source ↗" [ref=e89] [cursor=pointer]:
+                - /url: https://www.dawn.com/news/1998144/breathe-pakistan-international-climate-change-conference-concludes-with-calls-for-climate-resilience-coordinated-action
+    - generic [ref=e90]:
+      - generic [ref=e92]:
+        - paragraph [ref=e93]: Method
+        - heading "How To Read This Map" [level=2] [ref=e94]
+      - generic [ref=e95]:
+        - article [ref=e96]:
+          - heading "Extraction" [level=3] [ref=e97]
+          - paragraph [ref=e98]: The corpus was extracted from the PDFs in the local News Source folder.
+        - article [ref=e99]:
+          - heading "Curation" [level=3] [ref=e100]
+          - paragraph [ref=e101]: Each article was manually curated into entities, relationship summaries, and stance labels.
+        - article [ref=e102]:
+          - heading "Interpretation" [level=3] [ref=e103]
+          - paragraph [ref=e104]: "Stance labels capture the article's framing of the relationship: supportive, constructive, warning, critical, or adjacent. Paths are calculated as the shortest route back to IFAD across the curated graph."

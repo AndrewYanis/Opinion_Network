@@ -1,0 +1,199 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - img "IFAD banner" [ref=e5]
+    - generic [ref=e7]:
+      - paragraph [ref=e8]: Opinion Mining From Local News PDFs
+      - heading "IFAD Opinion Network" [level=1] [ref=e9]
+      - paragraph [ref=e10]: A curated stance map of how IFAD is described across project news, climate-risk coverage, institutional diplomacy, and fertilizer-shock reporting.
+      - generic [ref=e11]:
+        - button "Center On IFAD" [ref=e12] [cursor=pointer]
+        - button "Reset View" [ref=e13] [cursor=pointer]
+  - main [ref=e14]:
+    - generic [ref=e15]:
+      - article [ref=e16]:
+        - paragraph [ref=e17]: Articles
+        - paragraph [ref=e18]: "13"
+        - paragraph [ref=e19]: PDF news sources mentioning IFAD or FIDA.
+      - article [ref=e20]:
+        - paragraph [ref=e21]: Entities
+        - paragraph [ref=e22]: "43"
+        - paragraph [ref=e23]: People, programs, governments, companies, and communities.
+      - article [ref=e24]:
+        - paragraph [ref=e25]: Country Contexts
+        - paragraph [ref=e26]: "12"
+        - paragraph [ref=e27]: Distinct country or regional contexts represented in the corpus.
+      - article [ref=e28]:
+        - paragraph [ref=e29]: Risk Links
+        - paragraph [ref=e30]: "5"
+        - paragraph [ref=e31]: 41 additional links are framed as project, policy, or partnership progress.
+    - generic [ref=e32]:
+      - generic [ref=e33]:
+        - generic [ref=e34]:
+          - generic [ref=e35]:
+            - paragraph [ref=e36]: Interactive Graph
+            - heading "Entity Network" [level=2] [ref=e37]
+          - generic [ref=e38]:
+            - generic [ref=e39]: Find entity
+            - searchbox "Find entity" [ref=e40]
+        - generic [ref=e41]:
+          - generic [ref=e42]: Supportive
+          - generic [ref=e44]: Constructive
+          - generic [ref=e46]: Warning
+          - generic [ref=e48]: Critical
+          - generic [ref=e50]: Adjacent
+        - paragraph [ref=e64]:
+          - text: Click any node to highlight the shortest path back to
+          - strong [ref=e65]: IFAD
+          - text: and inspect the linked evidence.
+      - complementary [ref=e66]:
+        - generic [ref=e68]:
+          - paragraph [ref=e69]: Selection
+          - heading "Network Overview" [level=2] [ref=e70]
+        - generic [ref=e71]:
+          - generic [ref=e72]:
+            - generic [ref=e73]:
+              - generic [ref=e74]: Corpus Summary
+              - generic [ref=e75]: Project-heavy coverage
+              - generic [ref=e76]: Risk cluster on fertilizer shock
+            - paragraph [ref=e77]: Most of the corpus presents IFAD as a development partner, co-financier, or program steward. The strongest negative pressure does not target IFAD itself; it appears in reporting where IFAD officials warn about fertilizer inflation, climate vulnerability, and fragile food systems.
+          - generic [ref=e78]:
+            - heading "What stands out" [level=3] [ref=e79]
+            - list [ref=e80]:
+              - listitem [ref=e81]: "West Africa coverage is strongly partnership-driven: Guinea, Burkina Faso, and Senegal all describe IFAD as enabling rural transformation."
+              - listitem [ref=e82]: South Asia coverage highlights implementation and youth entrepreneurship rather than controversy.
+              - listitem [ref=e83]: The warning cluster is concentrated around Alvaro Lario's remarks on fertilizer costs and food inflation, plus climate-risk messaging in Pakistan.
+          - generic [ref=e84]:
+            - heading "All Source Articles" [level=3] [ref=e85]
+            - article [ref=e86]:
+              - generic [ref=e87]:
+                - generic [ref=e88]: Supportive
+                - generic [ref=e89]: direct
+              - heading "IFAD and Burkina Faso Sign $59.75 M Deal to Strengthen Food Security and Climate-Resilient Agriculture" [level=4] [ref=e90]
+              - generic [ref=e91]: Devdiscourse · 2026-05-09 · Burkina Faso
+              - paragraph [ref=e92]: Portrays IFAD as a financing and implementation partner in Burkina Faso's ORIAM-SA food-sovereignty project.
+              - link "Open article source ↗" [ref=e93] [cursor=pointer]:
+                - /url: https://www.devdiscourse.com/article/other/3902225-ifad-and-burkina-faso-sign-5975-m-deal-to-strengthen-food-security-and-climate-resilient-agriculture
+            - article [ref=e94]:
+              - generic [ref=e95]:
+                - generic [ref=e96]: Constructive
+                - generic [ref=e97]: direct
+              - heading "Breathe Pakistan International Climate Change Conference concludes with calls for climate resilience, coordinated action" [level=4] [ref=e98]
+              - generic [ref=e99]: Dawn · 2026-05-07 · Pakistan
+              - paragraph [ref=e100]: Places IFAD in a climate-policy and agriculture-risk conversation rather than a bilateral project story.
+              - link "Open article source ↗" [ref=e101] [cursor=pointer]:
+                - /url: https://www.dawn.com/news/1998144/breathe-pakistan-international-climate-change-conference-concludes-with-calls-for-climate-resilience-coordinated-action
+            - article [ref=e102]:
+              - generic [ref=e103]:
+                - generic [ref=e104]: Adjacent
+                - generic [ref=e105]: indirect
+              - heading "Brasil e Italia discutem o avanco das relacoes bilaterais no setor de cafe" [level=4] [ref=e106]
+              - generic [ref=e107]: CNN Brasil · 2026-05-06 · Brazil / Italy
+              - paragraph [ref=e108]: Mentions IFAD as one of the Rome-based institutions that could benefit from closer alignment if the coffee organization relocates.
+              - link "Open article source ↗" [ref=e109] [cursor=pointer]:
+                - /url: https://www.cnnbrasil.com.br/agro/brasil-e-italia-discutem-o-avanco-das-relacoes-bilaterais-no-setor-de-cafe/
+            - article [ref=e110]:
+              - generic [ref=e111]:
+                - generic [ref=e112]: Constructive
+                - generic [ref=e113]: direct
+              - 'heading "Unlocking Climate Finance: Nigeria and IFAD Empower Stakeholders for Sustainable Solutions" [level=4] [ref=e114]'
+              - generic [ref=e115]: newz9 / EnviroNews · 2026-05-06 · Nigeria
+              - paragraph [ref=e116]: Places IFAD in a practical capacity-building role around climate finance for northern Nigeria.
+              - link "Open article source ↗" [ref=e117] [cursor=pointer]:
+                - /url: https://newz9.com/unlocking-climate-finance-nigeria-and-ifad-empower-stakeholders-for-sustainable-solutions-latest-insights-from-environews/
+            - article [ref=e118]:
+              - generic [ref=e119]:
+                - generic [ref=e120]: Warning
+                - generic [ref=e121]: indirect
+              - heading "El campo europeo preve perder 39.000 millones por el arancel a los fertilizantes importados" [level=4] [ref=e122]
+              - generic [ref=e123]: EuroEFE · 2026-05-05 · European Union
+              - paragraph [ref=e124]: Mentions IFAD through Alvaro Lario's fertilizer-price warning while focusing on EU farmer backlash against CBAM-related costs.
+              - link "Open article source ↗" [ref=e125] [cursor=pointer]:
+                - /url: https://efe.com/euro-efe/euroefe-economia/euroefe-agricultura-y-pesca/2026-05-05/ue-fertilizantes/
+            - article [ref=e126]:
+              - generic [ref=e127]:
+                - generic [ref=e128]: Warning
+                - generic [ref=e129]: direct
+              - heading "To NGT or not to NGT" [level=4] [ref=e130]
+              - generic [ref=e131]: POLITICO Pro · 2026-05-05 · European Union
+              - paragraph [ref=e132]: Presents IFAD through Alvaro Lario's testimony to the European Parliament on likely food inflation and structural vulnerability.
+              - link "Open article source ↗" [ref=e133] [cursor=pointer]:
+                - /url: https://www.politico.eu/pro/to-ngt-or-not-to-ngt/
+            - article [ref=e134]:
+              - generic [ref=e135]:
+                - generic [ref=e136]: Supportive
+                - generic [ref=e137]: direct
+              - 'heading "IFAD: confluire rimesse e investimenti diaspora senegalese verso sviluppo rurale" [level=4] [ref=e138]'
+              - generic [ref=e139]: Giornale Diplomatico · 2026-05-05 · Senegal / Italy
+              - paragraph [ref=e140]: Shows IFAD trying to convert remittances from Senegalese migrants in Italy into rural investment.
+              - link "Open article source ↗" [ref=e141] [cursor=pointer]:
+                - /url: https://www.giornalediplomatico.it/ifad-confluire-rimesse-e-investimenti-diaspora-senegalese-verso-sviluppo-rur.htm
+              - link "Open related official source" [ref=e142] [cursor=pointer]:
+                - /url: https://ffremittances.org/data/call-for-proposals-senegal/
+            - article [ref=e143]:
+              - generic [ref=e144]:
+                - generic [ref=e145]: Supportive
+                - generic [ref=e146]: direct
+              - heading "Building Stronger Cooperatives in the Rwandan Hills" [level=4] [ref=e147]
+              - generic [ref=e148]: Cordaid · 2026-05-04 · Rwanda
+              - paragraph [ref=e149]: Depicts IFAD as the funder behind a cooperative-strengthening export project in Rwanda.
+              - link "Open article source ↗" [ref=e150] [cursor=pointer]:
+                - /url: https://www.cordaid.org/en/news/building-stronger-cooperatives-in-the-rwandan-hills/
+            - article [ref=e151]:
+              - generic [ref=e152]:
+                - generic [ref=e153]: Supportive
+                - generic [ref=e154]: direct
+              - heading "Sri Lanka Bets on Youth Agripreneurs to Drive Agricultural Transformation and Food Security" [level=4] [ref=e155]
+              - generic [ref=e156]: Devdiscourse · 2026-05-01 · Sri Lanka
+              - paragraph [ref=e157]: Shows IFAD as a backer of youth-led agribusiness through Sri Lanka's SAPP program.
+              - link "Open article source ↗" [ref=e158] [cursor=pointer]:
+                - /url: https://www.devdiscourse.com/article/other/3893184-sri-lanka-bets-on-youth-agripreneurs-to-drive-agricultural-transformation-and-food-security
+            - article [ref=e159]:
+              - generic [ref=e160]:
+                - generic [ref=e161]: Supportive
+                - generic [ref=e162]: direct
+              - heading "AgriConnect Guinea Pact Launched to Transform Agriculture, Boost Jobs and Food Security" [level=4] [ref=e163]
+              - generic [ref=e164]: Devdiscourse · 2026-05-01 · Guinea
+              - paragraph [ref=e165]: Frames IFAD as a long-term development partner helping Guinea turn agriculture into a jobs and food-security engine.
+              - link "Open article source ↗" [ref=e166] [cursor=pointer]:
+                - /url: https://www.devdiscourse.com/article/other/3893211-agriconnect-guinea-pact-launched-to-transform-agriculture-boost-jobs-and-food-security
+            - article [ref=e167]:
+              - generic [ref=e168]:
+                - generic [ref=e169]: Warning
+                - generic [ref=e170]: direct
+              - heading "En Afrique, les petits agriculteurs pourraient perdre l'integralite de leurs revenus pour l'annee a cause d'engrais plus couteux" [level=4] [ref=e171]
+              - generic [ref=e172]: Les Echos · 2026-04-30 · Africa
+              - paragraph [ref=e173]: Uses IFAD president Alvaro Lario as a warning voice on fertilizer inflation and African food-system fragility.
+              - link "Open article source ↗" [ref=e174] [cursor=pointer]:
+                - /url: https://www.lesechos.fr/monde/enjeux-internationaux/guerre-en-iran-le-sujet-dalerte-numero-un-pour-lafrique-ce-sont-les-engrais-2224463
+            - article [ref=e175]:
+              - generic [ref=e176]:
+                - generic [ref=e177]: Constructive
+                - generic [ref=e178]: direct
+              - heading "JKCIP implementation reviewed at Tripartite Meeting in Visakhapatnam" [level=4] [ref=e179]
+              - generic [ref=e180]: Kashmir Images · 2026-04-30 · India
+              - paragraph [ref=e181]: Frames IFAD as a monitoring and implementation partner in Jammu and Kashmir's agriculture project.
+              - link "Open article source ↗" [ref=e182] [cursor=pointer]:
+                - /url: https://thekashmirimages.com/2026/04/30/jkcip-implementation-reviewed-at-tripartite-meeting-in-visakhapatnam/
+            - article [ref=e183]:
+              - generic [ref=e184]:
+                - generic [ref=e185]: Supportive
+                - generic [ref=e186]: direct
+              - heading "RMTP boosts rural incomes, transforms 750,000 families in six years" [level=4] [ref=e187]
+              - generic [ref=e188]: UNB · 2026-04-29 · Bangladesh
+              - paragraph [ref=e189]: Treats IFAD as a credible co-financier behind a scaled rural microenterprise program in Bangladesh.
+              - link "Open article source ↗" [ref=e190] [cursor=pointer]:
+                - /url: https://www.unb.com.bd/category/Bangladesh/rmtp-boosts-rural-incomes-transforms-750000-families-in-six-years/184809
+    - generic [ref=e191]:
+      - generic [ref=e193]:
+        - paragraph [ref=e194]: Method
+        - heading "How To Read This Map" [level=2] [ref=e195]
+      - generic [ref=e196]:
+        - article [ref=e197]:
+          - heading "Extraction" [level=3] [ref=e198]
+          - paragraph [ref=e199]: The corpus was extracted from the PDFs in the local News Source folder.
+        - article [ref=e200]:
+          - heading "Curation" [level=3] [ref=e201]
+          - paragraph [ref=e202]: Each article was manually curated into entities, relationship summaries, and stance labels.
+        - article [ref=e203]:
+          - heading "Interpretation" [level=3] [ref=e204]
+          - paragraph [ref=e205]: "Stance labels capture the article's framing of the relationship: supportive, constructive, warning, critical, or adjacent. Paths are calculated as the shortest route back to IFAD across the curated graph."

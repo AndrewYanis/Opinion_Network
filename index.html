@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IFAD Opinion Network</title>
+    <meta
+      name="description"
+      content="Interactive opinion network built from news articles mentioning IFAD."
+    />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      type="text/javascript"
+      src="https://unpkg.com/vis-network@9.1.9/dist/vis-network.min.js"
+    ></script>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/vis-network@9.1.9/styles/vis-network.min.css"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-banner">
+          <img src="./banner.png" alt="IFAD banner" />
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Opinion Mining From Local News PDFs</p>
+          <h1>IFAD Opinion Network</h1>
+          <p class="hero-copy">
+            A curated stance map of how IFAD is described across project news,
+            climate-risk coverage, institutional diplomacy, and fertilizer-shock
+            reporting.
+          </p>
+          <div class="hero-actions">
+            <button id="focus-ifad" class="primary-button">Center On IFAD</button>
+            <button id="reset-view" class="ghost-button">Reset View</button>
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <section class="metrics" id="metrics"></section>
+
+        <section class="workspace">
+          <div class="network-card panel">
+            <div class="panel-header">
+              <div>
+                <p class="panel-kicker">Interactive Graph</p>
+                <h2>Entity Network</h2>
+              </div>
+              <label class="search">
+                <span>Find entity</span>
+                <input
+                  id="node-search"
+                  type="search"
+                  placeholder="Search people, programs, organizations..."
+                  autocomplete="off"
+                />
+              </label>
+            </div>
+
+            <div class="legend" id="legend"></div>
+
+            <div class="network-frame">
+              <div id="network"></div>
+            </div>
+
+            <div class="helper-strip">
+              <p>
+                Click any node to highlight the shortest path back to
+                <strong>IFAD</strong> and inspect the linked evidence.
+              </p>
+            </div>
+          </div>
+
+          <aside class="detail-card panel">
+            <div class="panel-header">
+              <div>
+                <p class="panel-kicker">Selection</p>
+                <h2 id="detail-title">Network Overview</h2>
+              </div>
+            </div>
+
+            <div id="detail-content" class="detail-content"></div>
+          </aside>
+        </section>
+
+        <section class="method panel">
+          <div class="panel-header">
+            <div>
+              <p class="panel-kicker">Method</p>
+              <h2>How To Read This Map</h2>
+            </div>
+          </div>
+          <div id="method-content" class="method-grid"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
