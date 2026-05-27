@@ -114,7 +114,7 @@ function renderMetrics(data) {
     {
       label: "Articles",
       value: data.articles.length,
-      note: "PDF news sources mentioning IFAD or FIDA."
+      note: "News sources mentioning IFAD or FIDA."
     },
     {
       label: "Entities",
@@ -202,6 +202,7 @@ function renderNetwork(data) {
     autoResize: true,
     interaction: {
       hover: true,
+      selectConnectedEdges: false,
       navigationButtons: true,
       keyboard: {
         enabled: true,
@@ -286,6 +287,9 @@ function renderNetwork(data) {
     if (!edgeId || !state.edgeMap.has(edgeId)) {
       return;
     }
+    if (state.network.getSelectedNodes().length > 0) {
+      return;
+    }
     renderEdgeDetail(edgeId);
     highlightEdge(edgeId);
   });
@@ -315,9 +319,7 @@ function decorateNode(node) {
     label: node.label,
     shape: group.shape,
     value: node.size,
-    title: `<strong>${escapeHtml(node.label)}</strong><br>${escapeHtml(
-      node.description
-    )}`,
+    title: `${node.label}\n${node.description}`,
     color: {
       background: soften(group.color, 0.15),
       border: group.color,
@@ -347,9 +349,7 @@ function decorateEdge(edge) {
       inherit: false
     },
     selectionWidth: 0,
-    title: `<strong>${escapeHtml(edge.relation)}</strong><br>${escapeHtml(
-      edge.summary
-    )}`
+    title: `${edge.relation}\n${edge.summary}`
   };
 }
 
@@ -369,7 +369,8 @@ function renderOverview() {
       </div>
       <p>
         Most of the corpus presents IFAD as a development partner, co-financier,
-        or program steward. The strongest negative pressure does not target IFAD
+        or program steward across Africa, South Asia, Latin America, the Pacific,
+        and Japan. The strongest negative pressure still does not target IFAD
         itself; it appears in reporting where IFAD officials warn about fertilizer
         inflation, climate vulnerability, and fragile food systems.
       </p>
@@ -378,9 +379,9 @@ function renderOverview() {
     <section class="detail-block">
       <h3>What stands out</h3>
       <ul>
-        <li>West Africa coverage is strongly partnership-driven: Guinea, Burkina Faso, and Senegal all describe IFAD as enabling rural transformation.</li>
-        <li>South Asia coverage highlights implementation and youth entrepreneurship rather than controversy.</li>
-        <li>The warning cluster is concentrated around Alvaro Lario's remarks on fertilizer costs and food inflation, plus climate-risk messaging in Pakistan.</li>
+        <li>West Africa remains heavily partnership-driven, but the map now also includes a larger resilience cluster spanning Chad, Zimbabwe, Guatemala, Bangladesh, Moldova, Brazil, Fiji and Japan.</li>
+        <li>New markdown sources broaden the graph from project finance into gender-responsive agriculture, Rome-based food governance, irrigation infrastructure and bilateral cooperation.</li>
+        <li>The warning cluster is still concentrated around fertilizer costs, food inflation and climate vulnerability, especially through Alvaro Lario and regional IFAD voices.</li>
       </ul>
     </section>
 
